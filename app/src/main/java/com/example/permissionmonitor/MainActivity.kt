@@ -10,11 +10,11 @@ class MainActivity : Activity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
-         فال. layout = التخطيط الخطي (هذا..) 
- layout.orientation = خطي. عمودي. 
-   layout.setPadding (باللغة الإنجليزية) .   30, 40, 30, 30)
+        val layout = LinearLayout(this)
+        layout.orientation = LinearLayout.VERTICAL
+        layout.setPadding(30, 40, 30, 30)
 
-         فال. title = نظرة نصية (هذا..) 
+        val title = TextView(this)
         title.text = "Permission Monitor"
         title.textSize = 25f
         layout.addView(title)
@@ -38,6 +38,4 @@ class MainActivity : Activity() {
 
         setContentView(layout)
     }
-  layout.setPadding (باللغة الإنجليزية) .  
-
-    
+}
