@@ -1,17 +1,17 @@
-الإضافات {
- معرف ( "com.android.application")
- معرف ( "org.jetbrains.kotlin.android")
+plugins {
+    id("com.android.application")
+    id("org.jetbrains.kotlin.android")
 }
 
-الروبوت. {
- اسم الفضاء = "com.example.permissionmonitor"
- تجميع SDK = 35
+android {
+    namespace = "com.example.permissionmonitor"
+    compileSdk = 35
 
- الخلط الافتراضي { 
- التطبيق = "com.example.permissionmonitor"
- minSdk = 26
- الهدف SDK = 35
- نسخة رمز = 1
- اسم النسخة = "1.0"
- } 
+    defaultConfig {
+        applicationId = "com.example.permissionmonitor"
+        minSdk = 26
+        targetSdk = 35
+        versionCode = 1
+        versionName = "1.0"
+    }
 }
