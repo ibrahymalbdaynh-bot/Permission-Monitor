@@ -39,3 +39,5 @@ class MainActivity : Activity() {
         setContentView(layout)
     }
   layout.setPadding (باللغة الإنجليزية) .  
+
+    
